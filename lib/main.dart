@@ -1,3 +1,4 @@
+import 'proxy_client.dart';
 import 'package:flutter/material.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:google_generative_ai/google_generative_ai.dart';
@@ -1037,7 +1038,7 @@ class _DomainIdeasScreenState
     });
 
     try {
-      final model = GenerativeModel(
+      final model = GenerativeModel(httpClient: ProxyClient(),
         model: 'gemini-3.5-flash-lite',
         apiKey: apiKey,
       );
@@ -1196,7 +1197,7 @@ class _IdeaAnalyzerScreenState
     });
 
     try {
-      final model = GenerativeModel(
+      final model = GenerativeModel(httpClient: ProxyClient(),
         model: 'gemini-3.5-flash-lite',
         apiKey: apiKey,
       );
@@ -1365,7 +1366,7 @@ class _ExistingSolutionsScreenState
     });
 
     try {
-      final model = GenerativeModel(
+      final model = GenerativeModel(httpClient: ProxyClient(),
         model: 'gemini-3.5-flash-lite',
         apiKey: apiKey,
       );
@@ -1555,7 +1556,7 @@ class _PPTGuideScreenState extends State<PPTGuideScreen> {
     });
 
     try {
-      final model = GenerativeModel(
+      final model = GenerativeModel(httpClient: ProxyClient(),
         model: 'gemini-3.5-flash-lite',
         apiKey: apiKey,
       );
@@ -1744,7 +1745,7 @@ class _PrototypeGuideScreenState extends State<PrototypeGuideScreen> {
     });
 
     try {
-      final model = GenerativeModel(
+      final model = GenerativeModel(httpClient: ProxyClient(),
         model: 'gemini-3.5-flash-lite',
         apiKey: apiKey,
       );
@@ -1932,7 +1933,7 @@ class _SpeechGeneratorScreenState
     });
 
     try {
-      final model = GenerativeModel(
+      final model = GenerativeModel(httpClient: ProxyClient(),
         model: 'gemini-3.5-flash-lite',
         apiKey: apiKey,
       );
@@ -2224,7 +2225,7 @@ class _UploadIdeaScreenState extends State<UploadIdeaScreen> {
 
     try {
 
-      final model = GenerativeModel(
+      final model = GenerativeModel(httpClient: ProxyClient(),
         model: 'gemini-3.5-flash-lite',
         apiKey: apiKey,
       );
@@ -2560,7 +2561,7 @@ class _AuthenticityCheckerScreenState
     try {
       const apiKey = String.fromEnvironment('GEMINI_API_KEY');
 
-      final model = GenerativeModel(
+      final model = GenerativeModel(httpClient: ProxyClient(),
         model: 'gemini-3.5-flash-lite',
         apiKey: apiKey,
       );
@@ -2863,7 +2864,7 @@ class _HackathonDiscoveryScreenState
     try {
       const apiKey = String.fromEnvironment('GEMINI_API_KEY');
 
-      final model = GenerativeModel(
+      final model = GenerativeModel(httpClient: ProxyClient(),
         model: 'gemini-3.5-flash-lite',
         apiKey: apiKey,
       );
@@ -3197,7 +3198,7 @@ class _AIChatScreenState extends State<AIChatScreen> {
 
     const apiKey = String.fromEnvironment('GEMINI_API_KEY');
 
-    final model = GenerativeModel(
+    final model = GenerativeModel(httpClient: ProxyClient(),
       model: 'gemini-3.5-flash-lite',
       apiKey: apiKey,
     );
